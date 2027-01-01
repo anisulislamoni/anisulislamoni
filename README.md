@@ -11,7 +11,7 @@
 <!-- 🔭 I just launched my first course: [Become A VS Code SuperHero!][course]!-->
 - 🌱 I’m currently learning everything 🤣
 - 👯 I’m looking to collaborate with others
-- 🥅 2026 Goals: Contribute more to Open Source projects
+- 🥅 2027 Goals: Contribute more to Open Source projects
 - ⚡ Fun fact: I love to solve suduko
 
 ### Connect with me:
@@ -94,7 +94,7 @@
   <!--RECENT_ACTIVITY:end-->
 
   <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, January 1st, 2027, 5:22:35 AM
+Last Updated: Friday, January 1st, 2027, 12:22:27 PM
   <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
